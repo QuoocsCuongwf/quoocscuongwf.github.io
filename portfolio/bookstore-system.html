@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookstore Management System - Le Quoc Cuong</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="rag-system.html">
+</head>
+<body>
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-content">
+                <a href="../index.html" class="logo">LQC</a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="../index.html#about" class="nav-link">About</a></li>
+                    <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+                    <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                    <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-detail">
+        <div class="container">
+            <a href="../index.html#projects" class="back-button">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+                Back to Projects
+            </a>
+            
+            <div class="project-hero">
+                <h1>Bookstore Management System</h1>
+                <div class="project-meta">
+                    <div class="meta-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        </svg>
+                        <span>Backend / Full Stack</span>
+                    </div>
+                    <div class="meta-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                        <span>3 months</span>
+                    </div>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-item">Java</span>
+                    <span class="tech-item">Spring Boot</span>
+                    <span class="tech-item">MySQL</span>
+                    <span class="tech-item">REST API</span>
+                    <span class="tech-item">Spring Security</span>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <div class="content-section">
+                    <h2>Project Overview</h2>
+                    <p>
+                        A comprehensive bookstore management platform built with Spring Boot that handles inventory 
+                        management, order processing, and customer relationship management. The system provides a 
+                        complete backend solution for running an online bookstore.
+                    </p>
+                </div>
+
+                <div class="content-section">
+                    <h2>Key Features</h2>
+                    
+                    <h3>Book Catalog Management</h3>
+                    <ul>
+                        <li>CRUD operations for book inventory</li>
+                        <li>Category and author management</li>
+                        <li>Advanced search and filtering</li>
+                        <li>Stock level tracking and alerts</li>
+                    </ul>
+
+                    <h3>Order Processing System</h3>
+                    <ul>
+                        <li>Shopping cart functionality</li>
+                        <li>Order creation and management</li>
+                        <li>Order status tracking (pending, processing, shipped, delivered)</li>
+                        <li>Order history and invoicing</li>
+                    </ul>
+
+                    <h3>User Authentication & Authorization</h3>
+                    <ul>
+                        <li>JWT-based authentication</li>
+                        <li>Role-based access control (Customer, Admin, Manager)</li>
+                        <li>User profile management</li>
+                        <li>Password encryption and security</li>
+                    </ul>
+
+                    <h3>RESTful API Design</h3>
+                    <ul>
+                        <li>Well-structured REST endpoints</li>
+                        <li>API documentation with Swagger</li>
+                        <li>Request validation and error handling</li>
+                        <li>Pagination and sorting support</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h2>Technical Architecture</h2>
+                    <p>
+                        Built following Spring Boot best practices with a layered architecture. Uses JPA/Hibernate 
+                        for ORM and MySQL for data persistence.
+                    </p>
+                    <ul>
+                        <li>Service layer for business logic</li>
+                        <li>Repository pattern for data access</li>
+                        <li>DTO pattern for data transfer</li>
+                        <li>Exception handling with custom responses</li>
+                        <li>Unit and integration testing</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h2>Database Design</h2>
+                    <ul>
+                        <li>Normalized database schema</li>
+                        <li>Foreign key relationships and constraints</li>
+                        <li>Indexed columns for query optimization</li>
+                        <li>Transaction management for data consistency</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h2>Links</h2>
+                    <div style="display: flex; gap: var(--spacing-md); margin-top: var(--spacing-md);">
+                        <a href="#" class="btn btn-primary">View Code</a>
+                        <a href="../index.html#projects" class="btn btn-ghost">Back to Projects</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Le Quoc Cuong. Built with HTML, CSS, and JavaScript.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema Booking System - Le Quoc Cuong</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="rag-system.html">
+</head>
+<body>
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-content">
+                <a href="../index.html" class="logo">LQC</a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="../index.html#about" class="nav-link">About</a></li>
+                    <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+                    <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                    <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-detail">
+        <div class="container">
+            <a href="../index.html#projects" class="back-button">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+                Back to Projects
+            </a>
+            
+            <div class="project-hero">
+                <h1>Cinema Booking System</h1>
+                <div class="project-meta">
+                    <div class="meta-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        </svg>
+                        <span>Full Stack</span>
+                    </div>
+                    <div class="meta-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                        <span>5 months</span>
+                    </div>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-item">Java</span>
+                    <span class="tech-item">Spring Boot</span>
+                    <span class="tech-item">JavaScript</span>
+                    <span class="tech-item">MySQL</span>
+                    <span class="tech-item">Thymeleaf</span>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <div class="content-section">
+                    <h2>Project Overview</h2>
+                    <p>
+                        A comprehensive cinema ticket booking platform that allows users to browse movies, select seats, 
+                        and complete bookings. The system features an interactive seat map, real-time availability updates, 
+                        and integrated payment processing.
+                    </p>
+                </div>
+
+                <div class="content-section">
+                    <h2>Key Features</h2>
+                    
+                    <h3>Movie & Showtime Management</h3>
+                    <ul>
+                        <li>Movie catalog with details (title, genre, duration, rating)</li>
+                        <li>Showtime scheduling across multiple screens</li>
+                        <li>Dynamic pricing based on seat type and time</li>
+                        <li>Admin panel for content management</li>
+                    </ul>
+
+                    <h3>Interactive Seat Selection</h3>
+                    <ul>
+                        <li>Visual seat map with real-time availability</li>
+                        <li>Multiple seat types (Regular, Premium, VIP)</li>
+                        <li>Seat locking mechanism during booking process</li>
+                        <li>Responsive seat map for mobile devices</li>
+                    </ul>
+
+                    <h3>Booking Management</h3>
+                    <ul>
+                        <li>Multi-step booking workflow</li>
+                        <li>Booking confirmation with QR code tickets</li>
+                        <li>Booking history and cancellation</li>
+                        <li>Email notifications for booking updates</li>
+                    </ul>
+
+                    <h3>Payment Integration</h3>
+                    <ul>
+                        <li>Multiple payment methods support</li>
+                        <li>Payment gateway integration</li>
+                        <li>Transaction tracking and receipts</li>
+                        <li>Refund processing for cancellations</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h2>Technical Implementation</h2>
+                    <p>
+                        Built with Spring Boot on the backend and vanilla JavaScript for the interactive frontend. 
+                        Uses WebSocket for real-time seat availability updates.
+                    </p>
+                    <ul>
+                        <li>RESTful API architecture</li>
+                        <li>Database transaction management for concurrent bookings</li>
+                        <li>Optimistic locking to prevent double booking</li>
+                        <li>Scheduled tasks for seat release and cleanup</li>
+                        <li>Caching for frequently accessed data</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h2>Challenges Solved</h2>
+                    <ul>
+                        <li>Race condition handling for concurrent seat selection</li>
+                        <li>Optimal database indexing for fast seat queries</li>
+                        <li>Session management for temporary seat holds</li>
+                        <li>Mobile-responsive seat map rendering</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h2>Links</h2>
+                    <div style="display: flex; gap: var(--spacing-md); margin-top: var(--spacing-md);">
+                        <a href="#" class="btn btn-primary">View Code</a>
+                        <a href="../index.html#projects" class="btn btn-ghost">Back to Projects</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Le Quoc Cuong. Built with HTML, CSS, and JavaScript.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

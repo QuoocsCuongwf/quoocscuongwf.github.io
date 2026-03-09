@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Wallet Payment System - Le Quoc Cuong</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="rag-system.html">
+</head>
+<body>
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-content">
+                <a href="../index.html" class="logo">LQC</a>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="../index.html#about" class="nav-link">About</a></li>
+                    <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
+                    <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
+                    <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="project-detail">
+        <div class="container">
+            <a href="../index.html#projects" class="back-button">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+                Back to Projects
+            </a>
+            
+            <div class="project-hero">
+                <h1>E-Wallet Payment System</h1>
+                <div class="project-meta">
+                    <div class="meta-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        </svg>
+                        <span>Backend / Payment</span>
+                    </div>
+                    <div class="meta-item">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                        <span>4 months</span>
+                    </div>
+                </div>
+                <div class="tech-stack">
+                    <span class="tech-item">Java</span>
+                    <span class="tech-item">Spring Boot</span>
+                    <span class="tech-item">MySQL</span>
+                    <span class="tech-item">MoMo API</span>
+                    <span class="tech-item">QR Code</span>
+                    <span class="tech-item">REST API</span>
+                </div>
+            </div>
+
+            <div class="project-content">
+                <div class="content-section">
+                    <h2>Project Overview</h2>
+                    <p>
+                        A comprehensive digital wallet system that enables secure payment transactions through QR codes 
+                        and integrates with payment gateway services. The system provides a seamless payment experience 
+                        for both merchants and customers with real-time transaction processing.
+                    </p>
+                </div>
+
+                <div class="content-section">
+                    <h2>Key Features</h2>
+                    
+                    <h3>QR Code Payment</h3>
+                    <ul>
+                        <li>Dynamic QR code generation for each transaction</li>
+                        <li>Real-time QR code scanning and validation</li>
+                        <li>Support for multiple payment amounts</li>
+                        <li>Secure payment confirmation flow</li>
+                    </ul>
+
+                    <h3>Payment Gateway Integration</h3>
+                    <ul>
+                        <li>MoMo sandbox API integration for testing</li>
+                        <li>Webhook handling for payment notifications</li>
+                        <li>Payment retry mechanism</li>
+                        <li>Idempotency handling to prevent duplicate charges</li>
+                    </ul>
+
+                    <h3>Transaction Management</h3>
+                    <ul>
+                        <li>Complete transaction history tracking</li>
+                        <li>Transaction status monitoring (pending, completed, failed)</li>
+                        <li>Refund processing capabilities</li>
+                        <li>Transaction reconciliation reports</li>
+                    </ul>
+
+                    <h3>Security Features</h3>
+                    <ul>
+                        <li>JWT-based authentication</li>
+                        <li>Request signature verification</li>
+                        <li>Payment data encryption</li>
+                        <li>Rate limiting and fraud detection</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h2>Technical Architecture</h2>
+                    <p>
+                        Built with Spring Boot following clean architecture principles. The system uses MySQL for 
+                        persistent storage and implements async processing for payment callbacks.
+                    </p>
+                    <ul>
+                        <li>Layered architecture: Controller → Service → Repository</li>
+                        <li>Event-driven payment notification handling</li>
+                        <li>Transaction management with ACID guarantees</li>
+                        <li>RESTful API design with comprehensive documentation</li>
+                    </ul>
+                </div>
+
+                <div class="content-section">
+                    <h2>Links</h2>
+                    <div style="display: flex; gap: var(--spacing-md); margin-top: var(--spacing-md);">
+                        <a href="#" class="btn btn-primary">View Code</a>
+                        <a href="../index.html#projects" class="btn btn-ghost">Back to Projects</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Le Quoc Cuong. Built with HTML, CSS, and JavaScript.</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
